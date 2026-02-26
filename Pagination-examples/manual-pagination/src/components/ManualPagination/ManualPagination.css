@@ -1,0 +1,29 @@
+.list-item{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: lightskyblue;
+    margin-bottom: 4px;
+    margin-top: 10px;
+    border-radius: 10px;
+    margin-right:100px;
+    margin-left:100px;
+}
+.footer-buttons-container{
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    margin-right:100px;
+    margin-top:40px;
+    margin-bottom:40px;
+}
+.pagination-button{
+    margin-right:4px;
+    height:30px;
+    width:50px;
+    border:none;
+}
+.active-button{
+    background-color: lightskyblue;
+    font-weight: 700;
+}

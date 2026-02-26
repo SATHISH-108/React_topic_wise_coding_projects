@@ -1,0 +1,10 @@
+.navbar-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  background-color: blue;
+  color: #ffffff;
+}
+.icon {
+  height: 40px;
+}

@@ -1,0 +1,17 @@
+.tags-filter-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #475569;
+  margin: 10px;
+  padding-left: 30px;
+  padding-right: 30px;
+  color: #ffffff;
+}
+.list-button {
+  background-color: #f3aa4e;
+  color: #ffffff;
+  padding: 10px;
+  border-radius: 10px;
+  border: transparent;
+}

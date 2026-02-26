@@ -1,0 +1,28 @@
+.tags-list-container {
+  width: 60vw;
+  height: 100vh;
+  background-color: #000000;
+  color: #ffffff;
+}
+
+.un-ordered-list-container {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-evenly;
+  list-style-type: none;
+}
+
+.active {
+  background-color: #f3aa4e;
+  border-radius: 10px;
+  padding: 10px;
+  color: #ffffff;
+  border: transparent;
+}
+.inactive {
+  border: 2px solid #f3aa4e;
+  border-radius: 10px;
+  color: #ffffff;
+  background-color: #000000;
+  padding: 10px;
+}

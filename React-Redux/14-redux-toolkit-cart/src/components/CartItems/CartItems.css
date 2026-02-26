@@ -1,0 +1,37 @@
+.cartitems-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+.item-image {
+  height: 80px;
+  width: 100px;
+}
+.remove-paragraph {
+  color: red;
+}
+.icon-button {
+  height: 10px;
+  width: 30px;
+}
+.footer-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.total-amount-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  width: 100vw;
+}
+.clear-cart-button {
+  background-color: lightgoldenrodyellow;
+  color: red;
+  border: transparent;
+  padding: 5px;
+  width: 100px;
+  height: 35px;
+  border-radius: 10px;
+  font-weight: 700;
+}

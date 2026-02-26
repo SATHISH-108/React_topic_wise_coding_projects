@@ -1,0 +1,13 @@
+.countries-image-container {
+  display: flex;
+  flex-direction: column;
+  /* flex-wrap: wrap; */
+  background-color: #1f1f2f;
+  width: 300px;
+  margin: 10px;
+}
+.countries-image-content-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}

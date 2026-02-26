@@ -1,0 +1,32 @@
+.modal-container {
+  position: fixed;
+  background-color: lightyellow;
+  width: 350px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+  margin-top: 300px;
+  margin-left: 38vw;
+  border-radius: 20px;
+}
+.modal-buttons-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  width: 350px;
+  margin-bottom: 20px;
+}
+.modal-button {
+  border: transparent;
+  color: #000000;
+  /* font-weight: bold; */
+  padding: 10px;
+  border-radius: 5px;
+}
+.confirm {
+  background-color: red;
+}
+.cancel {
+  background-color: green;
+}

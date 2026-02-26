@@ -1,0 +1,25 @@
+.task-input-container {
+  width: 40vw;
+  height: 100vh;
+  background-color: #1a171d;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.input-name {
+  width: 330px;
+  height: 30px;
+}
+.select-tag {
+  width: 330px;
+  height: 30px;
+}
+.add-button {
+  background-color: hsl(33, 87%, 63%);
+  color: #ffffff;
+  padding: 15px;
+  border: transparent;
+  border-radius: 10px;
+}

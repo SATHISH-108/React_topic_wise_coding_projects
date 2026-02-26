@@ -1,0 +1,14 @@
+.button {
+  background-color: green;
+  color: white;
+  border: none;
+  padding: 5px;
+  border-radius: 5px;
+}
+.drink-data {
+  background-color: green;
+  color: white;
+  border-radius: 5px;
+  padding: 5px;
+  outline: none;
+}
